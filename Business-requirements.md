@@ -1,8 +1,10 @@
-Business requirements:
-•	Medicines sales management
-•	Medicines supplies management
-•	Displaying required information in a convenient format
-•	Ability to sort and filter displayed information
-•	Ability check if medicine is available
-•	Support for discount cards
-•	Restrictions for purchasing prescription drugs 
+•	Log in to system
+•	Log out of system
+•	Display, add or remove medicine
+•	Display only available medicines
+•	Change medicine quantity or price
+•	Display, add or remove suppliers
+•	Display, add or remove orders
+•	Display, add or remove customer discount accounts.
+•	Sort required information by some property
+•	Filter required information by some property
