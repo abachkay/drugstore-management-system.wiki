@@ -4,4 +4,4 @@
 •	Ability to sort and filter displayed information<br/>
 •	Ability to check if medicine is available<br/>
 •	Support for discount cards<br/>
-•	Restrictions for purchasing prescription drugs <br/>
+•	Restrictions of purchasing prescription drugs <br/>
