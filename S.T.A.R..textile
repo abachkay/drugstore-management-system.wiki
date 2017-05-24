@@ -1,0 +1,24 @@
+Situation: little time to implement big system.
+Task: find a way to simplify system.
+Action: I gave up the ideas about customer accounts, different types of medicines, different user types.
+Result: system is poor and incomplete, but it works.
+
+Situation: problems with code-behind approach, a lot of confusing code.
+Task: find another way to organize integration between UI and logic.
+Action: refactor system with MVVM pattern.
+Result: logic doesn’t depend on view.
+
+Situation: too much data displayed in main window.
+Task: shrink main window, so that it wouldn’t be so excessive.
+Action: split UI markup in main window into several views, each for different tab.
+Result: tabs’ markup is in different view, no excessive code.
+
+Situation: no notify UI elements if properties are changed INotifyPropertyChange must be implemented, but implementing it in each ViewModel is a code repeat.
+Task: find a way to avoid code repeat.
+Action: create a ViewModelBase class, which implements INotifyPropertyChange and inherit all ViewModels from him
+Result: no code repeat.
+
+Situation: I wanted my app to look nice, but I got short on time.
+Task: to make app to look nice fast and easy.
+Action: import and use MaretialDesign package.
+Result: app looks great.
