@@ -1,0 +1,1 @@
+![](https://github.com/abachkay/drugstore-management-system/blob/master/DBModel.PNG?raw=true)
